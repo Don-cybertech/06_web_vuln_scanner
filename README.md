@@ -307,8 +307,15 @@ When `--report` is specified, the scanner generates a dark-themed HTML report:
 
 ## Author
 
-**Egwu Donatus Achema** — Cybersecurity Student | Python Developer
+**Egwu Donatus Achema** 
+
+Cybersecurity Analyst | Python Developer
+
 - GitHub: [@Don-cybertech](https://github.com/Don-cybertech)
+  
+- LinkedIn: (www.linkedin.com/in/egwu-donatus-achema-8a9251378)
+  
+- Gmail: (donatusachema@gmail.com)
 
 > *"The quieter you become, the more you are able to hear." — Kali Linux*
 

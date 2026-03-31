@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <title>Web Vulnerability Scan Report</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: monospace; background: #0d1117; color: #c9d1d9; padding: 2rem; }
+    h1 { color: #58a6ff; margin-bottom: .5rem; }
+    .meta { color: #8b949e; font-size: .85em; margin-bottom: 1.5rem; }
+    .summary { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+    .badge { border: 1px solid; border-radius: 8px; padding: .5rem 1rem;
+              display: flex; flex-direction: column; align-items: center; min-width: 90px; }
+    .badge span { font-size: .75em; }
+    .badge strong { font-size: 1.5em; }
+    table { width: 100%; border-collapse: collapse; font-size: .82em; }
+    th { background: #161b22; color: #58a6ff; padding: .6rem .5rem; text-align: left; }
+    td { padding: .4rem .5rem; border-bottom: 1px solid #21262d; vertical-align: top; }
+    tr:hover { background: #161b22; }
+    .none { color: #2ecc71; font-size: 1.1em; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>🛡 Web Vulnerability Scan Report</h1>
+  <div class='meta'>
+    Target: http://demo.testfire.net &nbsp;|&nbsp;
+    Scan Time: 2026-03-30 23:07 &nbsp;|&nbsp;
+    Duration: 2487.2s &nbsp;|&nbsp;
+    Requests: 952 &nbsp;|&nbsp;
+    Findings: 45
+  </div>
+
+  <div class='summary'><div class='badge' style='border-color:#8e44ad'><span style='color:#8e44ad'>CRITICAL</span><strong>0</strong></div><div class='badge' style='border-color:#e74c3c'><span style='color:#e74c3c'>HIGH</span><strong>45</strong></div><div class='badge' style='border-color:#e67e22'><span style='color:#e67e22'>MEDIUM</span><strong>0</strong></div><div class='badge' style='border-color:#2ecc71'><span style='color:#2ecc71'>LOW</span><strong>0</strong></div><div class='badge' style='border-color:#3498db'><span style='color:#3498db'>INFO</span><strong>0</strong></div></div>
+
+  
+  <table>
+    <thead>
+      <tr>
+        <th>Time</th><th>Severity</th><th>Type</th>
+        <th>URL</th><th>Parameter</th><th>Payload</th><th>Evidence</th>
+      </tr>
+    </thead>
+    <tbody><tr><td>2026-03-30T22:27:14</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:27:22</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:27:29</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:27:44</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:28:13</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:29:47</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:30:17</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:30:57</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:31:32</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:32:09</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:32:49</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:33:30</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:34:46</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:35:24</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:36:28</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:37:11</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:37:51</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:40:02</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:40:55</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:41:55</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:43:30</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:44:11</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:44:41</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:45:51</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:47:01</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:47:45</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:48:16</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:49:07</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:50:16</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:51:33</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:51:49</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:52:17</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:52:33</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:52:46</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:55:10</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:55:36</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:55:43</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:55:48</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:56:16</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:56:29</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:56:55</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:57:29</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T22:58:05</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T23:00:57</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+<tr><td>2026-03-30T23:02:50</td><td style='color:#e74c3c;font-weight:bold'>HIGH</td><td>Cross-Site Scripting (XSS)</td><td style='word-break:break-all'>http://demo.testfire.net/search.jsp</td><td>['query']</td><td style='font-family:monospace'><script>alert('XSS')</script></td><td><script>alert('XSS')</script></td></tr>
+</tbody>
+  </table>
+</body>
+</html>
